@@ -1,0 +1,6 @@
+[submodule "Aperture-Example-Pack"]
+	path = references/Aperture-Example-Pack
+	url = https://github.com/IrisShaders/Aperture-Example-Pack.git
+[submodule "Eclipse-Shader"]
+	path = references/Eclipse-Shader
+	url = https://github.com/Merlin1809/Eclipse-Shader.git

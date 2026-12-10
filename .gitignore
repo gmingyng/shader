@@ -1,0 +1,3 @@
+/preview-lab/.venv/
+__pycache__/
+*.pyc
